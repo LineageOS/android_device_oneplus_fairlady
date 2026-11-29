@@ -46,6 +46,8 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace(r'(fdSupport += )TRUE;', r'\1FALSE;'),
     'odm/etc/init/init.camera_process.rc': blob_fixup()
         .regex_replace('    delete_recursion', '    #delete_recursion'),
+    'odm/lib64/hw/camera.oemlayer.v2.so': blob_fixup()
+        .patch_file('blob-patches/camera.oemlayer.v2.py'),
     'odm/lib64/libEIS.so': blob_fixup()
         .clear_symbol_version('AHardwareBuffer_acquire')
         .clear_symbol_version('AHardwareBuffer_allocate')
