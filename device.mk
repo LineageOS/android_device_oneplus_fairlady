@@ -51,6 +51,9 @@ PRODUCT_PACKAGES += \
 # Recovery
 $(call soong_config_set_bool,recovery,target_recovery_uses_qti_drm,true)
 
+# Sensors
+$(call soong_config_set_bool,OPLUS_SENSORS,ENABLE_FUSIONLIGHT,true)
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
