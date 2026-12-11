@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "973a314b_0686dc75",
+        "filename": "device.mk",
+        "patchSetId": 5
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 10067
+      },
+      "writtenOn": "2026-12-11T08:37:44Z",
+      "side": 1,
+      "message": "eh, i fixed that with fpush.",
+      "revId": "9adada491da29f9807f8ae8053aead2ebdf65a50",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
